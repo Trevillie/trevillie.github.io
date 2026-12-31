@@ -1,0 +1,33 @@
+# jemdoc: nofooter
+# jemdoc: title{Hector Dongyu Meng}
+= {{<span style="font-weight:normal">Hector</span>}} Dongyu Meng {{<span class="title-links"><img src="res/name.png" height="30px" style="vertical-align:middle; margin-right:1em"/> <a href="https://scholar.google.com/citations?user=URdHfGMAAAAJ&hl=en"><img src="res/scholar.png" height="40.0em" style="vertical-align:middle"/></a> <a href="https://github.com/Trevillie"><img src="res/github.png" height="40.0em" style="vertical-align:middle"/></a> <a href="https://www.linkedin.com/in/trevillie/"><img src="res/linkedin.png" height="40.0em" style="vertical-align:middle"/></a></span>}}
+
+Hi there, 🤖 or 🧑, whatever leads you here, welcome!
+
+I'm a security researcher with [https://www.paloaltonetworks.com/ Palo Alto Networks]. While my current focus is malware analysis, my past research involves smart contract analysis, DeFi anomaly detection, symbolic execution, and adversarial ML.
+
+I received my Ph.D. from [https://ucsb.edu/ UC Santa Barbara], where I worked in [https://seclab.cs.ucsb.edu/ SecLab] with [https://www.cs.ucsb.edu/~vigna/ Giovanni Vigna] and [https://www.cs.ucsb.edu/~chris/ Christopher Kruegel]. Previously, I studied at [http://www.shanghaitech.edu.cn/eng/ ShanghaiTech University] with [http://web.cs.ucdavis.edu/~hchen/ Hao Chen] and at [http://www.tsinghua.edu.cn/publish/newthuen/ Tsinghua University] Department of Automation.
+
+Wanna chat? Feel free to reach out at trevillie \[dot\] mdy \[at\] gmail \[dot\] com.
+
+== Publications
+
+- {{<span class="venue">NDSS 26</span>}}[papers/Houston_NDSS_2026_Full_Version.pdf Houston: Real-Time Anomaly Detection of Attacks against Ethereum DeFi Protocols]{{<span class="authors">}}
+*Dongyu Meng*\*, Fabio Gritti\*, Robert McLaughlin, Nicola Ruaro, Ilya Grishchenko, Christopher Kruegel, Giovanni Vigna{{</span>}}
+- {{<span class="venue">USENIX 25</span>}}[https://www.usenix.org/system/files/usenixsecurity25-ruaro.pdf Approve Once, Regret Forever: On the Exploitation of Ethereum’s Approve-TransferFrom Ecosystem]{{<span class="authors">}}
+Nicola Ruaro, Fabio Gritti, *Dongyu Meng*, Robert McLaughlin, Ilya Grishchenko, Christopher Kruegel, Giovanni Vigna{{</span>}}
+- {{<span class="venue">DIMVA 25</span>}}[https://ylya.github.io/papers/dimva25.pdf A History of Greed: Practical Symbolic Execution for Ethereum Smart Contracts]{{<span class="authors">}}
+Nicola Ruaro, Fabio Gritti, Robert McLaughlin, *Dongyu Meng*, Ilya Grishchenko, Christopher Kruegel, Giovanni Vigna{{</span>}}
+- {{<span class="venue">EuroSP 21</span>}}[https://sites.cs.ucsb.edu/~vigna/publications/2021_EuroSP_Bullseye.pdf Bullseye Polytope: Scalable Clean-Label Poisoning Attack with Improved Transferability]{{<span class="authors">}}
+Hojjat Aghakhani, *Dongyu Meng*, Yu-Xiang Wang, Christopher Kruegel, Giovanni Vigna{{</span>}}
+- {{<span class="venue">AsiaCCS 21</span>}}[https://seclab.cs.ucsb.edu/files/publications/Meng2021_Bran.pdf Bran: Reduce Vulnerability Search Space in Large Open Source Repositories by Learning Bug Symptoms]{{<span class="authors">}}
+*Dongyu Meng*, Michele Guerriero, Aravind Machiry, Hojjat Aghakhani, Priyanka Bose, Andrea Continella, Christopher Kruegel, Giovanni Vigna{{</span>}}
+- {{<span class="venue">CCS 17</span>}}[https://dl.acm.org/doi/pdf/10.1145/3133956.3134057 MagNet: a Two-Pronged Defense Against Adversarial Examples]{{<span class="pub-links">}} [https://docs.google.com/presentation/d/18s1pSqhVPT8QlTJbaZ_lPRdzWYQdVw9BdnAGb3RjG1o/edit?usp=sharing \[Slides\]] [https://github.com/Trevillie/MagNet \[Code\]]{{</span>}}{{<span class="authors">}}
+*Dongyu Meng*, and Hao Chen{{</span>}}
+- {{<span class="venue">CNS 17</span>}}[papers/wu2017fingerprinting.pdf Evaluating Private Modes in Desktop and Mobile Browsers and Their Resistance to Fingerprinting]{{<span class="authors">}}
+Yuanyi Wu, *Dongyu Meng*, and Hao Chen{{</span>}}
+
+== Service
+
+- PC: USENIX Security 2027
+- Reviewer: Journal of Information Security and Applications
